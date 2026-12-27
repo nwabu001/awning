@@ -200,7 +200,8 @@
   --ns-border: var(--line-2); --ns-panelbg: #ffffff; --ns-msgbg: var(--sand); --ns-muted: var(--ink-3); }
 .assistant-panels { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 8px; }
 #agent-app.ns-composed-app [data-ns-slot="chat"] { height: min(560px, calc(100vh - 330px)); min-height: 380px; }
-#agent-app .ns-chat { background: var(--ns-bg); }
+/* The runtime's 480px minimum would push the chat out of a shorter box. */
+#agent-app.ns-composed-app [data-ns-slot="chat"] > .ns-chat { background: var(--ns-bg); min-height: 0; }
 #agent-app input[type="checkbox"], #agent-app input[type="radio"] { width: auto; }
 #agent-app input, #agent-app select, #agent-app textarea { width: auto; padding: revert; border-radius: revert; box-shadow: none; }
 #agent-app .ns-header { flex-wrap: wrap; }

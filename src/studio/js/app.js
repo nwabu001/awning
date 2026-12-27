@@ -521,7 +521,8 @@ class AwningPage {
     const total = 7;
     const done = total - r.missing.length;
     const box = $("checklist");
-    box.replaceChildren(
+    // replaceChildren() would print a null part as the word "null".
+    box.replaceChildren(...[
       h("div", { class: "check-head" },
         h("b", {}, r.ready ? "Your storefront is ready" : "Finish your storefront"),
         h("span", { class: "muted small" }, `${done} of ${total}`),
@@ -531,7 +532,7 @@ class AwningPage {
       r.missing.length ? h("ul", { class: "todo" }, ...r.missing.map((m) => h("li", {}, m))) : null,
       r.tips.length ? h("ul", { class: "tips" }, ...r.tips.map((m) => h("li", {}, m))) : null,
       this.lastDownload ? h("p", { class: "done-note" }, `Downloaded ${this.lastDownload.file}. Next: publish it, as How it works explains.`) : null,
-    );
+    ].filter(Boolean));
     $("preview-url").textContent = `${this.draft.store.slug}.netlify.app`;
   }
 
