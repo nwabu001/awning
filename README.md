@@ -28,7 +28,7 @@ Needs Node 20 or later. No npm packages are needed.
 ```sh
 npm run build          # builds dist/studio and dist/stores
 npm run check          # builds, then validates every network
-npm test               # builds, then runs all 36 tests, three suites at once
+npm test               # builds, then runs all 37 tests, three suites at once
 npm run serve:studio   # http://127.0.0.1:8080
 npm run serve:stores   # http://localhost:8081   (in a second terminal)
 ```

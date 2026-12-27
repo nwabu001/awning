@@ -70,6 +70,10 @@ test("bad draft input is refused with a reason and changes nothing", () => {
   assert.equal(JSON.stringify(draft.summary()), before);
 });
 
+test("a new draft shows naira prices with the naira sign", () => {
+  assert.match(new Draft(STARTERS.food).summary().catalog[0].priceText, /^₦4,500/);
+});
+
 test("day groups expand in week order", () => {
   assert.deepEqual(expandDays(["sat", "weekdays"]), ["mon", "tue", "wed", "thu", "fri", "sat"]);
   assert.equal(expandDays("every day").length, 7);

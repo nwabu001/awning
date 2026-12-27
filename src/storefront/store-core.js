@@ -136,7 +136,7 @@ export function slugify(text) {
 export function formatMoney(store, amount) {
   try {
     return new Intl.NumberFormat(store.locale || "en", {
-      style: "currency",
+      style: "currency", currencyDisplay: "narrowSymbol",
       currency: store.currency,
       maximumFractionDigits: Number.isInteger(amount) ? 0 : 2,
     }).format(amount);
