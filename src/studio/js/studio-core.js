@@ -58,6 +58,20 @@ export class Draft {
   constructor(raw) {
     this.version = 0;
     this.replace(raw || STARTERS.food);
+    this.untouched = !raw;
+  }
+
+  /**
+   * The draft the assistant works on. The sample a first visit shows is only an example, so
+   * the assistant starts from a blank draft instead of mixing sample items into a real store.
+   */
+  get ownerDraft() {
+    if (!this.untouched) {
+      return this;
+    }
+    const blank = new Draft(STARTERS.blank);
+    blank.version = this.version;
+    return blank;
   }
 
   /**
@@ -69,6 +83,7 @@ export class Draft {
     if (!raw || !raw.name) {
       this.raw.name = "";
     }
+    this.untouched = false;
     this.version += 1;
     return this;
   }
@@ -307,6 +322,7 @@ export class Draft {
     const name = next.name;
     this.raw = core.normalizeStore(next);
     this.raw.name = name ? this.raw.name : "";
+    this.untouched = false;
     this.version += 1;
     return { ok: true, version: this.version, readiness: this.summary().readiness };
   }

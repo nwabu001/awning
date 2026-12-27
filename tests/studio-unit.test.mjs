@@ -43,6 +43,23 @@ test("each accepted draft change raises the version by one", () => {
   assert.equal(draft.summary().catalog.length, 0);
 });
 
+test("the assistant never mixes the first visit's sample items into an owner's store", () => {
+  const first = new Draft();
+  assert.equal(first.summary().catalog.length, 2, "a first visit shows the sample menu");
+  const owner = first.ownerDraft;
+  assert.equal(owner.version, first.version);
+  assert.equal(owner.addItems([{ name: "Meat pie", price: 1500 }]).ok, true);
+  assert.deepEqual(owner.summary().catalog.map((i) => i.name), ["Meat pie"]);
+  assert.equal(owner.summary().fulfilment.delivery, false);
+  assert.equal(owner.ownerDraft, owner);
+  // What the owner typed by hand, or a starting point they chose, is theirs to keep.
+  const typed = new Draft();
+  typed.updateBusiness({ name: "Titi" });
+  assert.equal(typed.ownerDraft, typed);
+  const chosen = new Draft(STARTERS.fashion);
+  assert.equal(chosen.ownerDraft, chosen);
+});
+
 test("bad draft input is refused with a reason and changes nothing", () => {
   const draft = new Draft(STARTERS.food);
   const before = JSON.stringify(draft.summary());

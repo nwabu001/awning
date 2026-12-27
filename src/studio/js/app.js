@@ -73,15 +73,17 @@ class AwningPage {
   // ----- Operations: the page, the assistant and the tests call these. -----
 
   getDraft() {
-    return { ...this.draft.summary(), lastDownload: this.lastDownload };
+    return { ...this.draft.ownerDraft.summary(), lastDownload: this.lastDownload };
   }
 
-  /** Run a draft change, then save it and show it in the Studio. */
+  /** Run the assistant's draft change, then save it and show it in the Studio. */
   change(operation, tab) {
-    const result = operation(this.draft);
+    const draft = this.draft.ownerDraft;
+    const result = operation(draft);
     if (!result.ok) {
       return result;
     }
+    this.draft = draft;
     if (!HEADLESS) {
       saveDraft(globalThis.localStorage, this.draft);
       if (this.route !== "studio") this.go("studio");
