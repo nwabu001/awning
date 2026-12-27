@@ -1,0 +1,13 @@
+Awning
+Copyright 2026 the Awning authors. Licensed under the Apache License, Version 2.0 (LICENSE).
+
+This project includes third-party software:
+
+- vendor/agentify-website: the Agentify Website skill and browser runtime from
+  cognizant-ai-labs/agentic-web (see vendor/agentify-website/UPSTREAM.txt for the commit),
+  Apache License 2.0.
+- src/shared/fonts: Inter and Fraunces, SIL Open Font License 1.1 (license texts beside
+  the fonts).
+
+The six storefronts in content/stores are fictional sample businesses. Their names,
+prices and phone numbers are made up.

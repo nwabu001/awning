@@ -1,0 +1,116 @@
+{
+  "schema": "awning.store/v1",
+  "demo": true,
+  "slug": "bloom-and-basket",
+  "name": "Bloom & Basket",
+  "tagline": "Fresh Kenyan flowers and gift hampers, delivered",
+  "category": "Florist & gifts",
+  "city": "Westlands, Nairobi",
+  "country": "Kenya",
+  "currency": "KES",
+  "locale": "en-KE",
+  "timezone": "Africa/Nairobi",
+  "about": "Roses and seasonal stems straight from Naivasha farms, arranged in our Westlands studio. Same-day delivery across Nairobi for birthdays, anniversaries and get-well wishes.",
+  "contact": {
+    "whatsapp": "2540000000104",
+    "phone": "+254 000 000 104",
+    "instagram": "bloomandbasket.sample",
+    "address": "Woodvale Grove, Westlands, Nairobi"
+  },
+  "hours": {
+    "mon": [
+      "08:00",
+      "19:00"
+    ],
+    "tue": [
+      "08:00",
+      "19:00"
+    ],
+    "wed": [
+      "08:00",
+      "19:00"
+    ],
+    "thu": [
+      "08:00",
+      "19:00"
+    ],
+    "fri": [
+      "08:00",
+      "19:00"
+    ],
+    "sat": [
+      "08:00",
+      "19:00"
+    ],
+    "sun": [
+      "10:00",
+      "15:00"
+    ]
+  },
+  "fulfilment": {
+    "pickup": true,
+    "delivery": true,
+    "deliveryArea": "Nairobi within the bypasses",
+    "deliveryFee": 400,
+    "notes": "Order before 14:00 for same-day delivery. Add a card message in the note."
+  },
+  "payment": "M-Pesa or card on delivery",
+  "policies": "Flowers are replaced free if they arrive damaged.",
+  "theme": {
+    "accent": "#BE185D"
+  },
+  "catalog": [
+    {
+      "name": "Dozen red roses",
+      "price": 2500,
+      "category": "Bouquets",
+      "description": "Twelve long-stem Naivasha roses with greenery.",
+      "tags": [
+        "bestseller",
+        "romance"
+      ]
+    },
+    {
+      "name": "Mixed seasonal bouquet",
+      "price": 3200,
+      "category": "Bouquets",
+      "description": "The florist's choice of the week's best stems.",
+      "priceFrom": true
+    },
+    {
+      "name": "Sunflower bunch",
+      "price": 1800,
+      "category": "Bouquets",
+      "description": "Five sunflowers wrapped in kraft paper.",
+      "available": false
+    },
+    {
+      "name": "Get-well basket",
+      "price": 4500,
+      "category": "Hampers",
+      "description": "Flowers, fruit, honey and a card.",
+      "leadTime": "Same day"
+    },
+    {
+      "name": "Celebration hamper",
+      "price": 8500,
+      "category": "Hampers",
+      "description": "Flowers, sparkling juice, chocolates and biscuits.",
+      "leadTime": "Next day"
+    },
+    {
+      "name": "Potted orchid",
+      "price": 3800,
+      "category": "Plants",
+      "description": "Phalaenopsis orchid in a ceramic pot.",
+      "unit": "pot"
+    },
+    {
+      "name": "Wedding flowers consultation",
+      "price": 0,
+      "category": "Events",
+      "description": "Free consultation for wedding and event flowers.",
+      "unit": "session"
+    }
+  ]
+}

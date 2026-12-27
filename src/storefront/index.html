@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storefront · Awning</title>
+  <meta name="description" content="An open agentic storefront built with Awning. Browse, ask the store's assistant and send an order.">
+  <meta name="theme-color" content="#FBF8F3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to products</a>
+
+  <header class="sf-top">
+    <div class="sf-wrap sf-top-inner">
+      <a class="sf-brand" href="./" aria-label="Home">
+        <span class="sf-monogram" id="sf-monogram" aria-hidden="true">·</span>
+        <span>
+          <span class="sf-name" id="sf-name">Loading store…</span>
+          <span class="sf-sub" id="sf-sub"></span>
+        </span>
+      </a>
+      <div class="sf-top-actions">
+        <span class="sf-status" id="sf-status" hidden></span>
+        <a class="btn btn-ghost" id="sf-call" hidden>Call</a>
+        <a class="btn btn-primary" id="sf-whatsapp" target="_blank" rel="noopener" hidden>WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="sf-demo-banner" id="sf-demo-banner" hidden>
+    <div class="sf-wrap">Sample storefront. Its business, prices and numbers are made up, and orders open a preview instead of WhatsApp.</div>
+  </div>
+
+  <main>
+    <section class="sf-hero">
+      <div class="sf-wrap sf-hero-inner">
+        <div>
+          <p class="sf-eyebrow" id="sf-eyebrow"></p>
+          <h1 id="sf-tagline">Welcome</h1>
+          <p class="sf-about" id="sf-about"></p>
+          <ul class="sf-facts" id="sf-facts"></ul>
+        </div>
+        <aside class="sf-hero-card" aria-label="At a glance">
+          <p class="sf-hero-card-label">Today</p>
+          <p class="sf-hero-today" id="sf-today"></p>
+          <dl class="sf-glance" id="sf-glance"></dl>
+          <div class="sf-hero-actions">
+            <a class="btn btn-primary" href="#assistant">Ask the assistant</a>
+            <a class="btn btn-ghost" href="#catalog">Browse</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="sf-wrap sf-grid">
+      <section id="catalog" class="sf-catalog" aria-labelledby="catalog-heading">
+        <div class="sf-section-head">
+          <h2 id="catalog-heading">Products &amp; services</h2>
+          <label class="sf-search">
+            <span class="visually-hidden">Search the catalog</span>
+            <input id="sf-search" type="search" placeholder="Search the catalog" autocomplete="off">
+          </label>
+        </div>
+        <div class="sf-chips" id="sf-chips" role="group" aria-label="Categories"></div>
+        <div class="sf-items" id="sf-items" aria-live="polite"></div>
+      </section>
+
+      <aside class="sf-side">
+        <section id="assistant" class="assistant sf-card" aria-labelledby="assistant-heading">
+          <div class="assistant-head">
+            <h2 id="assistant-heading">Ask <span id="assistant-store">this store</span></h2>
+            <p>Ask what's available, what it costs and when it's ready. The assistant can fill your cart and prepare your order.</p>
+          </div>
+          <p class="assistant-note">Your messages and this store's details go to the AI provider you choose in the settings. You confirm before any order is sent.</p>
+          <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still order from the page.</p>
+          <div id="agent-app">
+            <div data-ns-slot="header"></div>
+            <div class="assistant-panels">
+              <div data-ns-slot="chat"></div>
+              <div data-ns-slot="agents"></div>
+            </div>
+            <div data-ns-slot="settings"></div>
+          </div>
+        </section>
+
+        <section id="cart" class="sf-card sf-cart" aria-labelledby="cart-heading">
+          <div class="sf-cart-head">
+            <h2 id="cart-heading">Your order</h2>
+            <span class="sf-count" id="sf-count">0 items</span>
+          </div>
+          <ul class="sf-lines" id="sf-lines"></ul>
+          <p class="sf-empty" id="sf-empty">Your cart is empty. Add something from the catalog, or ask the assistant.</p>
+          <div class="sf-totals" id="sf-totals" hidden>
+            <div><span>Subtotal</span><strong id="sf-subtotal"></strong></div>
+            <div id="sf-fee-row" hidden><span>Delivery</span><strong id="sf-fee"></strong></div>
+            <div class="sf-total"><span>Total</span><strong id="sf-total"></strong></div>
+          </div>
+          <form class="sf-checkout" id="sf-checkout" hidden novalidate>
+            <label>Name on the order<input name="customerName" autocomplete="name" maxlength="80" required></label>
+            <fieldset class="sf-fulfil" id="sf-fulfil">
+              <legend>How do you want it?</legend>
+              <label><input type="radio" name="fulfilment" value="pickup"> Pickup</label>
+              <label><input type="radio" name="fulfilment" value="delivery"> Delivery</label>
+            </fieldset>
+            <label id="sf-address-label" hidden>Delivery address<input name="address" autocomplete="street-address" maxlength="200"></label>
+            <label>Note for the business <span class="opt">(optional)</span><textarea name="note" rows="2" maxlength="300"></textarea></label>
+            <p class="sf-error" id="sf-error" role="alert" hidden></p>
+            <button class="btn btn-primary btn-block" type="submit" id="sf-send">Send order</button>
+            <p class="sf-fine" id="sf-fine"></p>
+          </form>
+          <div class="sf-receipt" id="sf-receipt" hidden></div>
+        </section>
+      </aside>
+    </div>
+
+    <section class="sf-info" aria-label="Store information">
+      <div class="sf-wrap sf-info-grid">
+        <div class="sf-card">
+          <h2>Opening hours</h2>
+          <table class="sf-hours" id="sf-hours"></table>
+          <p class="sf-fine" id="sf-tz"></p>
+        </div>
+        <div class="sf-card">
+          <h2>Ordering &amp; payment</h2>
+          <dl class="sf-dl" id="sf-ordering"></dl>
+        </div>
+        <div class="sf-card">
+          <h2>Find us</h2>
+          <dl class="sf-dl" id="sf-contact"></dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sf-footer">
+    <div class="sf-wrap sf-footer-inner">
+      <p>This storefront is an <strong>open agentic website</strong>. Other sites' assistants can ask it about products and hours at <code id="sf-network-url">storefront</code>.</p>
+      <p class="sf-made">Made with <a href="https://github.com/" id="sf-awning-link" target="_blank" rel="noopener">Awning</a> · <a href="agent-manifest.json">agent-manifest.json</a> · <a href="storefront.network.json">network</a></p>
+    </div>
+  </footer>
+
+  <dialog class="sf-dialog" id="sf-demo-dialog" aria-labelledby="sf-demo-title">
+    <h2 id="sf-demo-title">Order prepared</h2>
+    <p>This is a sample store, so nothing was sent. A real Awning store opens WhatsApp with this message, ready for the customer to send:</p>
+    <pre id="sf-demo-message"></pre>
+    <form method="dialog"><button class="btn btn-primary">Close</button></form>
+  </dialog>
+</body>
+</html>

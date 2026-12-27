@@ -1,0 +1,117 @@
+{
+  "schema": "awning.store/v1",
+  "demo": true,
+  "slug": "iya-bisi-fresh-farm",
+  "name": "Iya Bisi Fresh Farm",
+  "tagline": "Farm-fresh produce from Ibadan, picked to order",
+  "category": "Farm produce",
+  "city": "Ibadan",
+  "country": "Nigeria",
+  "currency": "NGN",
+  "locale": "en-NG",
+  "timezone": "Africa/Lagos",
+  "about": "A family farm on the Ibadan–Oyo road. We harvest vegetables, eggs and palm oil to order and deliver across Ibadan twice a week, on Tuesdays and Fridays.",
+  "contact": {
+    "whatsapp": "2340000000105",
+    "phone": "+234 000 000 0105",
+    "address": "Moniya, Ibadan, Oyo State"
+  },
+  "hours": {
+    "mon": [
+      "07:00",
+      "17:00"
+    ],
+    "tue": [
+      "07:00",
+      "17:00"
+    ],
+    "wed": [
+      "07:00",
+      "17:00"
+    ],
+    "thu": [
+      "07:00",
+      "17:00"
+    ],
+    "fri": [
+      "07:00",
+      "17:00"
+    ],
+    "sat": [
+      "07:00",
+      "13:00"
+    ],
+    "sun": null
+  },
+  "fulfilment": {
+    "pickup": true,
+    "delivery": true,
+    "deliveryArea": "Ibadan city",
+    "deliveryFee": 2000,
+    "minimumOrder": 8000,
+    "notes": "Deliveries go out on Tuesdays and Fridays. Pickup any day at the farm gate."
+  },
+  "payment": "Bank transfer or cash on delivery",
+  "theme": {
+    "accent": "#3F6212"
+  },
+  "catalog": [
+    {
+      "name": "Crate of eggs",
+      "price": 5800,
+      "category": "Poultry",
+      "description": "30 fresh eggs from free-range hens.",
+      "unit": "crate",
+      "tags": [
+        "bestseller"
+      ]
+    },
+    {
+      "name": "Ugwu leaves",
+      "price": 1500,
+      "category": "Vegetables",
+      "description": "Fluted pumpkin leaves, freshly cut.",
+      "unit": "bunch"
+    },
+    {
+      "name": "Tomatoes",
+      "price": 9000,
+      "category": "Vegetables",
+      "description": "Ripe Roma tomatoes.",
+      "unit": "basket (small)"
+    },
+    {
+      "name": "Scotch bonnet pepper (ata rodo)",
+      "price": 3500,
+      "category": "Vegetables",
+      "description": "Hot peppers for stews and soups.",
+      "unit": "paint bucket",
+      "tags": [
+        "spicy"
+      ]
+    },
+    {
+      "name": "Yam tubers",
+      "price": 4500,
+      "category": "Tubers",
+      "description": "Large white yam.",
+      "unit": "tuber",
+      "priceFrom": true
+    },
+    {
+      "name": "Red palm oil",
+      "price": 7500,
+      "category": "Oils",
+      "description": "Cold-pressed from our own palms.",
+      "unit": "5 litres"
+    },
+    {
+      "name": "Live broiler chicken",
+      "price": 12000,
+      "category": "Poultry",
+      "description": "About 2.5 kg, dressed on request.",
+      "leadTime": "1 day",
+      "unit": "bird"
+    }
+  ]
+}

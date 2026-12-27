@@ -1,0 +1,108 @@
+{
+  "schema": "awning.store/v1",
+  "demo": true,
+  "slug": "glow-by-zainab",
+  "name": "Glow by Zainab",
+  "tagline": "Hair, lashes and bridal makeup in Wuse 2",
+  "category": "Beauty salon",
+  "city": "Wuse 2, Abuja",
+  "country": "Nigeria",
+  "currency": "NGN",
+  "locale": "en-NG",
+  "timezone": "Africa/Lagos",
+  "about": "A calm salon for braids, wigs, lashes and makeup. We also travel to brides across Abuja. Send your preferred date in the order note and we confirm the time on WhatsApp.",
+  "contact": {
+    "whatsapp": "2340000000106",
+    "phone": "+234 000 000 0106",
+    "instagram": "glowbyzainab.sample",
+    "address": "Aminu Kano Crescent, Wuse 2, Abuja"
+  },
+  "hours": {
+    "mon": [
+      "09:00",
+      "19:00"
+    ],
+    "tue": [
+      "09:00",
+      "19:00"
+    ],
+    "wed": [
+      "09:00",
+      "19:00"
+    ],
+    "thu": [
+      "09:00",
+      "19:00"
+    ],
+    "fri": [
+      "09:00",
+      "19:00"
+    ],
+    "sat": [
+      "08:00",
+      "20:00"
+    ],
+    "sun": [
+      "13:00",
+      "18:00"
+    ]
+  },
+  "fulfilment": {
+    "pickup": true,
+    "delivery": false,
+    "notes": "Services are at the salon. Home and bridal visits are arranged on WhatsApp."
+  },
+  "payment": "Bank transfer or POS at the salon",
+  "policies": "A 30% deposit holds a bridal date. Please arrive with clean, detangled hair for braids.",
+  "theme": {
+    "accent": "#9D174D"
+  },
+  "catalog": [
+    {
+      "name": "Knotless braids (medium)",
+      "price": 35000,
+      "category": "Hair",
+      "description": "Waist length, hair extensions included.",
+      "leadTime": "5–6 hours",
+      "tags": [
+        "bestseller"
+      ]
+    },
+    {
+      "name": "Wig install and styling",
+      "price": 20000,
+      "category": "Hair",
+      "description": "Frontal or closure install, cut and style.",
+      "priceFrom": true
+    },
+    {
+      "name": "Silk press",
+      "price": 15000,
+      "category": "Hair",
+      "description": "Wash, treatment and silk press on natural hair."
+    },
+    {
+      "name": "Classic lash extensions",
+      "price": 18000,
+      "category": "Lashes",
+      "description": "Natural full set.",
+      "leadTime": "2 hours"
+    },
+    {
+      "name": "Soft glam makeup",
+      "price": 25000,
+      "category": "Makeup",
+      "description": "Makeup for parties and shoots at the salon."
+    },
+    {
+      "name": "Bridal makeup package",
+      "price": 180000,
+      "category": "Bridal",
+      "description": "Trial, wedding-day makeup and gele, at your venue in Abuja.",
+      "priceFrom": true,
+      "tags": [
+        "wedding"
+      ]
+    }
+  ]
+}

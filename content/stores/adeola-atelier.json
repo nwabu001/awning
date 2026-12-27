@@ -1,0 +1,134 @@
+{
+  "schema": "awning.store/v1",
+  "demo": true,
+  "slug": "adeola-atelier",
+  "name": "Adeola Atelier",
+  "tagline": "Bespoke Nigerian tailoring for weddings and work",
+  "category": "Tailoring & fashion",
+  "city": "Lekki, Lagos",
+  "country": "Nigeria",
+  "currency": "NGN",
+  "locale": "en-NG",
+  "timezone": "Africa/Lagos",
+  "about": "Made-to-measure agbada, senator wear, aso-ebi and office wear, cut in our Lekki studio. Bring your own fabric or choose from ours. Fittings by appointment.",
+  "contact": {
+    "whatsapp": "2340000000102",
+    "phone": "+234 000 000 0102",
+    "instagram": "adeola.atelier.sample",
+    "address": "Admiralty Way, Lekki Phase 1, Lagos"
+  },
+  "hours": {
+    "mon": [
+      "10:00",
+      "19:00"
+    ],
+    "tue": [
+      "10:00",
+      "19:00"
+    ],
+    "wed": [
+      "10:00",
+      "19:00"
+    ],
+    "thu": [
+      "10:00",
+      "19:00"
+    ],
+    "fri": [
+      "10:00",
+      "19:00"
+    ],
+    "sat": [
+      "10:00",
+      "17:00"
+    ],
+    "sun": null
+  },
+  "fulfilment": {
+    "pickup": true,
+    "delivery": true,
+    "deliveryArea": "Lagos Island and Lekki",
+    "deliveryFee": 3000,
+    "notes": "Measurements are taken at the studio or sent on WhatsApp."
+  },
+  "payment": "70% deposit to start, balance at pickup, by bank transfer",
+  "policies": "Free adjustments within 14 days of pickup.",
+  "theme": {
+    "accent": "#6D28D9"
+  },
+  "catalog": [
+    {
+      "name": "Agbada set (sewing only)",
+      "price": 85000,
+      "category": "Men",
+      "description": "Three-piece agbada with embroidery, using your fabric.",
+      "leadTime": "3 weeks",
+      "priceFrom": true,
+      "tags": [
+        "wedding"
+      ]
+    },
+    {
+      "name": "Senator kaftan (sewing only)",
+      "price": 35000,
+      "category": "Men",
+      "description": "Classic senator top and trousers, cut to your measurements.",
+      "leadTime": "10 days",
+      "priceFrom": true,
+      "tags": [
+        "bestseller"
+      ]
+    },
+    {
+      "name": "Aso-ebi gown",
+      "price": 55000,
+      "category": "Women",
+      "description": "Fitted aso-ebi dress in your fabric, styled to the event.",
+      "leadTime": "2 weeks",
+      "priceFrom": true,
+      "tags": [
+        "wedding"
+      ]
+    },
+    {
+      "name": "Iro and buba set",
+      "price": 40000,
+      "category": "Women",
+      "description": "Traditional wrapper, blouse and gele tying guide.",
+      "leadTime": "2 weeks",
+      "priceFrom": true
+    },
+    {
+      "name": "Office two-piece suit",
+      "price": 70000,
+      "category": "Workwear",
+      "description": "Ankara-trim or plain suit for women or men, fabric included.",
+      "leadTime": "2 weeks",
+      "priceFrom": true
+    },
+    {
+      "name": "Alterations",
+      "price": 5000,
+      "category": "Services",
+      "description": "Hems, taking in or letting out, zips and buttons.",
+      "unit": "piece",
+      "leadTime": "3 days",
+      "priceFrom": true
+    },
+    {
+      "name": "Fabric: premium Ankara",
+      "price": 18000,
+      "category": "Fabrics",
+      "description": "Six yards of wax print, several patterns in the studio.",
+      "unit": "6 yards"
+    },
+    {
+      "name": "Fabric: cashmere guinea",
+      "price": 45000,
+      "category": "Fabrics",
+      "description": "Soft guinea brocade for agbada.",
+      "unit": "5 yards",
+      "available": false
+    }
+  ]
+}

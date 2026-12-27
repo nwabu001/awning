@@ -1,0 +1,35 @@
+name: List a store on Main Street
+description: Ask to add your published Awning storefront to the Main Street directory.
+title: "List my store: "
+labels: ["listing"]
+body:
+  - type: markdown
+    attributes:
+      value: Publish your storefront first (see PUBLISH.txt in your download). We check that it loads and that its agent network passes the conformance check before listing it.
+  - type: input
+    id: name
+    attributes:
+      label: Business name
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Storefront address
+      placeholder: https://mama-titi.netlify.app/
+    validations:
+      required: true
+  - type: input
+    id: network
+    attributes:
+      label: Agent network address (your address followed by /storefront)
+      placeholder: https://mama-titi.netlify.app/storefront
+    validations:
+      required: true
+  - type: checkboxes
+    id: real
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is my own business, or I have the owner's permission to list it.
+          required: true

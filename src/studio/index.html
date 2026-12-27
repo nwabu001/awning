@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awning · Every small business, open to agents</title>
+  <meta name="description" content="Awning turns a small business that sells on WhatsApp into an open agentic storefront in minutes: free, static and readable by any AI agent. Find stores on Main Street.">
+  <meta name="theme-color" content="#FBF8F3">
+  <meta property="og:title" content="Awning · Every small business, open to agents">
+  <meta property="og:description" content="Build an agent-ready storefront in minutes. Free, open source, no server.">
+  <meta property="og:image" content="og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#/" aria-label="Awning home">
+        <img src="logo-mark.svg" alt="" width="34" height="34">
+        <span class="brand-word">Awning</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/" data-route="home">Overview</a>
+        <a href="#/studio" data-route="studio">Studio</a>
+        <a href="#/main-street" data-route="main-street">Main Street</a>
+        <a href="#/how" data-route="how">How it works</a>
+      </nav>
+      <div class="top-actions">
+        <a class="btn btn-quiet" id="repo-link" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-ink" href="#/studio">Build your storefront</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <main id="view" tabindex="-1">
+
+      <!-- ===================== Overview ===================== -->
+      <section class="route" data-view="home" aria-labelledby="home-title">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Open agentic web · for small business</p>
+            <h1 id="home-title">Every small business, open to&nbsp;agents.</h1>
+            <p class="lede">Millions of kitchens, tailors, farms and salons sell through WhatsApp. AI agents can't see them. Awning gives each one an open agentic storefront in minutes: a page customers love, an assistant that takes orders, and a public network any agent can ask.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary btn-lg" href="#/studio">Build a storefront free</a>
+              <a class="btn btn-ghost btn-lg" href="#/main-street">Explore Main Street</a>
+            </div>
+            <ul class="hero-proof">
+              <li>No server, no monthly fee</li>
+              <li>Built on the Worldwide Agentic Web spec</li>
+              <li>Open source, Apache-2.0</li>
+            </ul>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="mock-store">
+              <div class="mock-top"><span class="mock-mono">MT</span><div><b>Mama Titi's Kitchen</b><small>Yaba, Lagos</small></div><span class="mock-open">Open now</span></div>
+              <div class="mock-items">
+                <div><span>Party jollof rice</span><b>₦4,500</b></div>
+                <div><span>Egusi with pounded yam</span><b>₦5,500</b></div>
+                <div><span>Small chops box</span><b>₦6,500</b></div>
+              </div>
+            </div>
+            <div class="mock-chat">
+              <p class="bubble you">Who can deliver jollof to Yaba tonight?</p>
+              <p class="bubble bot"><b>Mama Titi's Kitchen</b> is open until 20:00 and delivers to Yaba for ₦1,500. Party jollof is ₦4,500 a plate. Shall I start your order?</p>
+              <p class="mock-consent">Asked Mama Titi's assistant, with your OK</p>
+            </div>
+          </div>
+        </div>
+
+        <section class="band" aria-labelledby="how-title">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">From WhatsApp catalog to agent-ready in three steps</h2>
+          <ol class="steps">
+            <li><span class="step-n">1</span><h3>Describe your business</h3><p>Fill in your products, prices, hours and delivery, or just tell the Awning assistant and watch the preview update.</p></li>
+            <li><span class="step-n">2</span><h3>Download your storefront</h3><p>Get a complete static website as a .zip: page, assistant, agent manifest and network. Drag it onto Netlify Drop and it's live.</p></li>
+            <li><span class="step-n">3</span><h3>Be found by agents</h3><p>List it on Main Street. Agents on any site can now ask your store what you sell, and customers send orders straight to your WhatsApp.</p></li>
+          </ol>
+        </section>
+
+        <section class="band" aria-labelledby="ships-title">
+          <p class="eyebrow">What every storefront ships</p>
+          <h2 id="ships-title">A real agentic website, not a chatbot bolted on</h2>
+          <div class="features">
+            <article><h3>Agent manifest</h3><p>A conforming <code>agent-manifest.json</code> tells any agent what the store's network is, what it can do and how to call it.</p></article>
+            <article><h3>Two-agent network</h3><p>A front assistant answers and fills the cart; an order desk checks and prepares each order. Both are grounded in the store's own data.</p></article>
+            <article><h3>Site actions with consent</h3><p>The assistant acts on the page through typed actions. Sending an order always asks the customer first, in plain words.</p></article>
+            <article><h3>Shared to the whole web</h3><p>An action bridge lets agents on other sites read the menu and hours, but never a customer's cart or details.</p></article>
+            <article><h3>Bring your own key</h3><p>Visitors choose their AI provider, such as Otari or OpenRouter. The business pays nothing for AI and never holds a key.</p></article>
+            <article><h3>WhatsApp-native orders</h3><p>Orders arrive as a tidy WhatsApp message with a reference, items and total, so the owner keeps working the way they already do.</p></article>
+          </div>
+        </section>
+
+        <section class="band" aria-labelledby="ms-preview-title">
+          <div class="band-head">
+            <div>
+              <p class="eyebrow">Main Street</p>
+              <h2 id="ms-preview-title">A directory that agents can read, too</h2>
+            </div>
+            <a class="btn btn-ghost" href="#/main-street">See every store</a>
+          </div>
+          <div class="store-grid" id="home-stores"></div>
+        </section>
+
+        <section class="cta-band">
+          <h2>Put your business on the agentic web today.</h2>
+          <p>It takes about ten minutes and costs nothing.</p>
+          <a class="btn btn-primary btn-lg" href="#/studio">Open the Studio</a>
+        </section>
+      </section>
+
+      <!-- ===================== Studio ===================== -->
+      <section class="route" data-view="studio" aria-labelledby="studio-title" hidden>
+        <div class="page-head">
+          <div>
+            <p class="eyebrow">Awning Studio</p>
+            <h1 id="studio-title" class="h1-sm">Build your storefront</h1>
+            <p class="muted">Everything saves in this browser. Ask the assistant, or edit by hand.</p>
+          </div>
+          <div class="studio-actions">
+            <span class="ready-pill" id="ready-pill">Checking…</span>
+            <button class="btn btn-ghost" type="button" id="btn-import">Import store.json</button>
+            <input type="file" id="import-file" accept="application/json,.json" hidden>
+            <button class="btn btn-primary" type="button" id="btn-download">Download storefront</button>
+          </div>
+        </div>
+
+        <div class="studio">
+          <div class="editor card">
+            <div class="tabs" role="tablist" aria-label="Storefront sections">
+              <button role="tab" type="button" id="tab-business" aria-controls="panel-business" aria-selected="true">Business</button>
+              <button role="tab" type="button" id="tab-catalog" aria-controls="panel-catalog" aria-selected="false">Catalog <span class="tab-count" id="catalog-count">0</span></button>
+              <button role="tab" type="button" id="tab-hours" aria-controls="panel-hours" aria-selected="false">Hours</button>
+              <button role="tab" type="button" id="tab-ordering" aria-controls="panel-ordering" aria-selected="false">Ordering</button>
+            </div>
+
+            <form class="panel" id="panel-business" role="tabpanel" aria-labelledby="tab-business" novalidate>
+              <div class="starter">
+                <span>Start from</span>
+                <button type="button" class="chip" data-starter="food">Food</button>
+                <button type="button" class="chip" data-starter="fashion">Fashion</button>
+                <button type="button" class="chip" data-starter="services">Services</button>
+                <button type="button" class="chip" data-starter="blank">Blank</button>
+              </div>
+              <label>Business name<input name="name" maxlength="80" placeholder="Mama Titi's Kitchen" autocomplete="organization"></label>
+              <label>Tagline<input name="tagline" maxlength="140" placeholder="Home-style Nigerian food, cooked fresh every morning"></label>
+              <div class="row2">
+                <label>Category<input name="category" maxlength="60" placeholder="Restaurant & catering" list="category-list"></label>
+                <label>City or area<input name="city" maxlength="60" placeholder="Yaba, Lagos"></label>
+              </div>
+              <datalist id="category-list">
+                <option value="Restaurant & catering"><option value="Bakery"><option value="Tailoring & fashion"><option value="Beauty salon"><option value="Farm produce"><option value="Florist & gifts"><option value="Repairs & services"><option value="Grocery"><option value="Pharmacy"><option value="Electronics">
+              </datalist>
+              <div class="row3">
+                <label>Country<input name="country" maxlength="60" placeholder="Nigeria"></label>
+                <label>Currency<select name="currency" id="currency-select"></select></label>
+                <label>Time zone<input name="timezone" maxlength="60" placeholder="Africa/Lagos" list="tz-list"></label>
+              </div>
+              <datalist id="tz-list">
+                <option value="Africa/Lagos"><option value="Africa/Accra"><option value="Africa/Nairobi"><option value="Africa/Johannesburg"><option value="Africa/Cairo"><option value="Africa/Casablanca"><option value="Africa/Dakar"><option value="Africa/Kampala"><option value="Africa/Kigali"><option value="Africa/Addis_Ababa"><option value="Europe/London"><option value="America/New_York"><option value="Asia/Kolkata"><option value="Asia/Manila"><option value="America/Sao_Paulo">
+              </datalist>
+              <label>About the business<textarea name="about" rows="3" maxlength="1200" placeholder="What you make or do, where, and what makes you special."></textarea></label>
+              <fieldset>
+                <legend>Brand colour</legend>
+                <div class="swatches" id="swatches"></div>
+              </fieldset>
+            </form>
+
+            <div class="panel" id="panel-catalog" role="tabpanel" aria-labelledby="tab-catalog" hidden>
+              <ul class="cat-list" id="cat-list"></ul>
+              <form class="add-item" id="add-item" novalidate>
+                <h3>Add a product or service</h3>
+                <div class="row2">
+                  <label>Name<input name="name" maxlength="80" required placeholder="Egusi soup with pounded yam"></label>
+                  <label>Price<input name="price" type="number" min="0" step="any" required placeholder="5500"></label>
+                </div>
+                <div class="row3">
+                  <label>Unit <span class="opt">(optional)</span><input name="unit" maxlength="30" placeholder="plate"></label>
+                  <label>Category<input name="category" maxlength="40" placeholder="Soups"></label>
+                  <label>Ready in <span class="opt">(optional)</span><input name="leadTime" maxlength="60" placeholder="2 days"></label>
+                </div>
+                <label>Description <span class="opt">(optional)</span><input name="description" maxlength="400" placeholder="Melon seed soup with spinach and beef."></label>
+                <label class="check"><input type="checkbox" name="priceFrom"> Price is a starting price ("from")</label>
+                <p class="form-error" id="add-error" role="alert" hidden></p>
+                <button class="btn btn-ink" type="submit">Add to catalog</button>
+              </form>
+            </div>
+
+            <form class="panel" id="panel-hours" role="tabpanel" aria-labelledby="tab-hours" hidden novalidate>
+              <p class="muted small">Times are in the business's time zone, 24-hour.</p>
+              <table class="hours-edit" id="hours-edit"></table>
+              <p class="form-error" id="hours-error" role="alert" hidden></p>
+            </form>
+
+            <form class="panel" id="panel-ordering" role="tabpanel" aria-labelledby="tab-ordering" hidden novalidate>
+              <h3>Where orders go</h3>
+              <div class="row2">
+                <label>WhatsApp number<input name="whatsapp" inputmode="tel" placeholder="+234 803 123 4567" autocomplete="tel"></label>
+                <label>Email <span class="opt">(if no WhatsApp)</span><input name="email" type="email" placeholder="orders@example.com" autocomplete="email"></label>
+              </div>
+              <div class="row2">
+                <label>Phone for calls <span class="opt">(optional)</span><input name="phone" inputmode="tel" placeholder="+234 803 123 4567"></label>
+                <label>Instagram <span class="opt">(optional)</span><input name="instagram" placeholder="@yourshop"></label>
+              </div>
+              <label>Address <span class="opt">(optional)</span><input name="address" maxlength="200" placeholder="14 Herbert Macaulay Way, Yaba"></label>
+              <h3>Pickup and delivery</h3>
+              <div class="toggles">
+                <label class="check"><input type="checkbox" name="pickup"> Pickup</label>
+                <label class="check"><input type="checkbox" name="delivery"> Delivery</label>
+              </div>
+              <div class="row2">
+                <label>Delivery fee<input name="deliveryFee" type="number" min="0" step="any" placeholder="1500"></label>
+                <label>Minimum order <span class="opt">(optional)</span><input name="minimumOrder" type="number" min="0" step="any" placeholder="0"></label>
+              </div>
+              <label>Delivery area<input name="deliveryArea" maxlength="200" placeholder="Yaba, Surulere and Ebute Metta"></label>
+              <label>Ordering notes <span class="opt">(optional)</span><input name="notes" maxlength="300" placeholder="Lunch orders before 11:00 arrive by 13:00."></label>
+              <label>How customers pay<input name="payment" maxlength="300" placeholder="Bank transfer or cash on pickup"></label>
+              <label>Policies <span class="opt">(optional)</span><textarea name="policies" rows="2" maxlength="600" placeholder="Deposits, returns, notice needed."></textarea></label>
+              <p class="form-error" id="ordering-error" role="alert" hidden></p>
+            </form>
+          </div>
+
+          <div class="preview">
+            <div class="preview-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="preview-url" id="preview-url">yourshop.netlify.app</span>
+              <div class="seg" role="group" aria-label="Preview size">
+                <button type="button" data-size="desktop" aria-pressed="true">Desktop</button>
+                <button type="button" data-size="phone" aria-pressed="false">Phone</button>
+              </div>
+            </div>
+            <div class="frame-wrap" id="frame-wrap">
+              <iframe id="preview" title="Live preview of your storefront" src="kit/index.html?preview=1" loading="lazy"></iframe>
+            </div>
+            <div class="checklist card" id="checklist" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== Main Street ===================== -->
+      <section class="route" data-view="main-street" aria-labelledby="ms-title" hidden>
+        <div class="page-head">
+          <div>
+            <p class="eyebrow">Main Street</p>
+            <h1 id="ms-title" class="h1-sm">Open agentic storefronts</h1>
+            <p class="muted">Every store here publishes its own agent network. Ask the Awning assistant and it can ask a store's assistant for you.</p>
+          </div>
+          <a class="btn btn-ghost" id="btn-list" href="#/how" >List your store</a>
+        </div>
+        <form class="filters" id="filters" role="search">
+          <label class="search-field"><span class="visually-hidden">Search stores</span><input id="ms-query" type="search" placeholder="Search for jollof, tailoring, bike repair…" autocomplete="off"></label>
+          <label><span class="visually-hidden">Category</span><select id="ms-category"><option value="">All categories</option></select></label>
+          <label><span class="visually-hidden">Country</span><select id="ms-country"><option value="">All countries</option></select></label>
+          <label class="check"><input type="checkbox" id="ms-open"> Open now</label>
+        </form>
+        <p class="result-line" id="ms-count" aria-live="polite"></p>
+        <div class="store-grid" id="ms-grid"></div>
+        <p class="muted small sample-note">The stores listed today are sample storefronts with made-up businesses, prices and numbers, so you can try every feature safely.</p>
+      </section>
+
+      <!-- ===================== How it works ===================== -->
+      <section class="route" data-view="how" aria-labelledby="how-page-title" hidden>
+        <div class="page-head">
+          <div>
+            <p class="eyebrow">How it works</p>
+            <h1 id="how-page-title" class="h1-sm">Publish, list and connect</h1>
+          </div>
+        </div>
+        <div class="doc">
+          <section class="card doc-card">
+            <h2>Publish your storefront in five minutes</h2>
+            <ol class="doc-steps">
+              <li>In the Studio, press <b>Download storefront</b>. You get a .zip named after your business.</li>
+              <li>Unzip it. Open <a href="https://app.netlify.com/drop" target="_blank" rel="noopener">Netlify Drop</a> and drag the folder onto the page. Your store is live at a new web address.</li>
+              <li>Prefer Cloudflare Pages or GitHub Pages? The <code>PUBLISH.txt</code> inside the folder walks you through both.</li>
+              <li>Share the address on your WhatsApp status and Instagram bio.</li>
+            </ol>
+          </section>
+          <section class="card doc-card">
+            <h2>List it on Main Street</h2>
+            <p>Main Street is an open list. Send your store's address and its network address (your address followed by <code>/storefront</code>) through the project's listing form on GitHub. Once it's reviewed, the Awning assistant can find your store and ask it questions for customers.</p>
+            <a class="btn btn-ghost" id="listing-link" href="https://github.com/" target="_blank" rel="noopener">Open the listing form</a>
+          </section>
+          <section class="card doc-card">
+            <h2>What agents can see</h2>
+            <ul class="doc-list">
+              <li><b>Public:</b> your business details, products, prices, hours and how ordering works. Any site's agent can read these through your store's action bridge.</li>
+              <li><b>Private:</b> each customer's cart, name and address stay in their own browser. Agents on other sites never see them.</li>
+              <li><b>Orders:</b> the assistant only prepares an order. The customer confirms it on screen, then presses Send in WhatsApp. You confirm and arrange payment.</li>
+            </ul>
+          </section>
+          <section class="card doc-card">
+            <h2>Built on the open agentic web</h2>
+            <p>Every Awning site follows the Worldwide Agentic Web MVP spec: a public <code>agent-manifest.json</code>, an agent network in the Neuro SAN data model, a browser runtime and a chat interface. Awning itself is an agentic site too: its <a href="agent-manifest.json">manifest</a> and <a href="awning.network.json">network</a> are public.</p>
+          </section>
+          <section class="card doc-card">
+            <h2>Questions</h2>
+            <dl class="faq">
+              <dt>Does it cost anything?</dt><dd>No. Awning is free and open source, and storefronts are static files that free hosts serve. Visitors who use the assistant bring their own AI key.</dd>
+              <dt>Do I need to code?</dt><dd>No. The Studio and its assistant build everything. Developers can edit <code>store.json</code> or the code directly.</dd>
+              <dt>Can I take payments?</dt><dd>Not on the storefront. Orders go to you on WhatsApp or email, and you agree payment with the customer as you do today.</dd>
+            </dl>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== Assistant dock ===================== -->
+    <aside class="dock">
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <div class="assistant-head">
+          <img src="logo-mark.svg" alt="" width="28" height="28">
+          <div>
+            <h2 id="assistant-heading">Awning assistant</h2>
+            <p>Builds your storefront with you, and finds stores on Main Street.</p>
+          </div>
+        </div>
+        <p class="assistant-note">Your messages go to the AI provider you choose in the settings. Before it asks a store's own assistant, it asks you.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the Studio and Main Street.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      <div class="foot-brand"><img src="logo-mark.svg" alt="" width="26" height="26"><span>Awning</span></div>
+      <p>Open source under Apache-2.0. Built for the Open Agentic Web. <a href="agent-manifest.json">agent-manifest.json</a> · <a href="awning.network.json">network</a> · <a href="directory.json">directory.json</a></p>
+    </div>
+  </footer>
+
+  <a class="dock-fab" href="#assistant">Ask Awning</a>
+</body>
+</html>

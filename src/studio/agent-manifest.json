@@ -1,0 +1,88 @@
+{
+  "brand": "Awning Assistant",
+  "networks": [
+    {
+      "name": "awning",
+      "front_man": "awning_guide",
+      "hocon": "./awning.network.json",
+      "description": "Build an open agentic storefront for a small business, and find stores on Main Street whose own assistants answer for them.",
+      "tags": [
+        "agentified-website",
+        "awning",
+        "small-business",
+        "directory"
+      ],
+      "sample_queries": [
+        "Help me build a storefront for my bakery in Ikeja",
+        "Who sells jollof rice in Lagos, and are they open now?",
+        "Ask Kofi Cycles if they can fix a puncture today",
+        "How do I publish my storefront for free?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": ["__STORES_ORIGIN__"],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls the storefront networks on the origins in allowed_peers only after the visitor agrees on a card. Other sites may call this network and search Main Street through its bridge."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "awning",
+    "front_man": "awning_guide",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0F5C55"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "awning",
+        "front_man": "awning_guide",
+        "aliases": [
+          "awning",
+          "awning_guide"
+        ],
+        "url": "awning"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_draft",
+      "update_business",
+      "set_contact",
+      "set_hours",
+      "set_fulfilment",
+      "add_items",
+      "update_item",
+      "download_storefront",
+      "search_storefronts",
+      "show_storefronts",
+      "get_guide"
+    ]
+  }
+}

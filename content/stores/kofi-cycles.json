@@ -1,0 +1,122 @@
+{
+  "schema": "awning.store/v1",
+  "demo": true,
+  "slug": "kofi-cycles",
+  "name": "Kofi Cycles",
+  "tagline": "Bicycle repairs, parts and rentals in Osu",
+  "category": "Bicycle shop",
+  "city": "Osu, Accra",
+  "country": "Ghana",
+  "currency": "GHS",
+  "locale": "en-GH",
+  "timezone": "Africa/Accra",
+  "about": "A two-mechanic workshop on Oxford Street. We fix bicycles while you wait, sell parts and helmets, and rent city bikes by the day for exploring Accra.",
+  "contact": {
+    "whatsapp": "2330000000103",
+    "phone": "+233 00 000 0103",
+    "email": "hello@kofi-cycles.example",
+    "address": "Oxford Street, Osu, Accra"
+  },
+  "hours": {
+    "mon": [
+      "08:00",
+      "18:00"
+    ],
+    "tue": [
+      "08:00",
+      "18:00"
+    ],
+    "wed": [
+      "08:00",
+      "18:00"
+    ],
+    "thu": [
+      "08:00",
+      "18:00"
+    ],
+    "fri": [
+      "08:00",
+      "18:00"
+    ],
+    "sat": [
+      "08:00",
+      "16:00"
+    ],
+    "sun": null
+  },
+  "fulfilment": {
+    "pickup": true,
+    "delivery": false,
+    "notes": "Repairs are done at the workshop. Rentals need a photo ID at pickup."
+  },
+  "payment": "Mobile money or cash",
+  "policies": "Rentals are returned by 18:00 the same day.",
+  "theme": {
+    "accent": "#0E7490"
+  },
+  "catalog": [
+    {
+      "name": "Basic tune-up",
+      "price": 120,
+      "category": "Repairs",
+      "description": "Brakes, gears, chain clean and tyre pressure.",
+      "leadTime": "Same day",
+      "tags": [
+        "bestseller"
+      ]
+    },
+    {
+      "name": "Puncture repair",
+      "price": 40,
+      "category": "Repairs",
+      "description": "Patch or replace the inner tube.",
+      "unit": "wheel",
+      "leadTime": "30 minutes"
+    },
+    {
+      "name": "Full service",
+      "price": 300,
+      "category": "Repairs",
+      "description": "Strip, clean, re-grease bearings, true wheels and adjust everything.",
+      "leadTime": "2 days"
+    },
+    {
+      "name": "City bike rental",
+      "price": 90,
+      "category": "Rentals",
+      "description": "Step-through bike with basket and lock.",
+      "unit": "day",
+      "tags": [
+        "tourists"
+      ]
+    },
+    {
+      "name": "Mountain bike rental",
+      "price": 140,
+      "category": "Rentals",
+      "description": "Hardtail mountain bike for trails around Aburi.",
+      "unit": "day"
+    },
+    {
+      "name": "Inner tube",
+      "price": 45,
+      "category": "Parts",
+      "description": "26, 27.5, 28 or 29 inch.",
+      "unit": "tube"
+    },
+    {
+      "name": "Helmet",
+      "price": 260,
+      "category": "Parts",
+      "description": "Adult helmet, sizes M and L.",
+      "unit": "helmet"
+    },
+    {
+      "name": "LED light set",
+      "price": 150,
+      "category": "Parts",
+      "description": "Rechargeable front and rear lights.",
+      "unit": "set"
+    }
+  ]
+}

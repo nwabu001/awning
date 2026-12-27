@@ -1,0 +1,163 @@
+{
+  "schema": "awning.store/v1",
+  "demo": true,
+  "slug": "mama-titi-kitchen",
+  "name": "Mama Titi's Kitchen",
+  "tagline": "Home-style Nigerian food, cooked fresh every morning",
+  "category": "Restaurant & catering",
+  "city": "Yaba, Lagos",
+  "country": "Nigeria",
+  "currency": "NGN",
+  "locale": "en-NG",
+  "timezone": "Africa/Lagos",
+  "about": "A family kitchen near the University of Lagos. We cook jollof, native soups and small chops every morning, deliver lunch to offices around Yaba and Surulere, and cater parties of up to 150 guests.",
+  "contact": {
+    "whatsapp": "2340000000101",
+    "phone": "+234 000 000 0101",
+    "instagram": "mamatitiskitchen.sample",
+    "address": "14 Herbert Macaulay Way, Yaba, Lagos"
+  },
+  "hours": {
+    "mon": [
+      "08:00",
+      "20:00"
+    ],
+    "tue": [
+      "08:00",
+      "20:00"
+    ],
+    "wed": [
+      "08:00",
+      "20:00"
+    ],
+    "thu": [
+      "08:00",
+      "20:00"
+    ],
+    "fri": [
+      "08:00",
+      "20:00"
+    ],
+    "sat": [
+      "09:00",
+      "21:00"
+    ],
+    "sun": [
+      "12:00",
+      "18:00"
+    ]
+  },
+  "fulfilment": {
+    "pickup": true,
+    "delivery": true,
+    "deliveryArea": "Yaba, Surulere, Ebute Metta and Akoka",
+    "deliveryFee": 1500,
+    "minimumOrder": 4000,
+    "notes": "Lunch orders sent before 11:00 arrive by 13:00."
+  },
+  "payment": "Bank transfer or cash on pickup",
+  "policies": "Party trays need 48 hours' notice and a 50% deposit, which the kitchen arranges on WhatsApp.",
+  "theme": {
+    "accent": "#B4491A"
+  },
+  "catalog": [
+    {
+      "name": "Party jollof rice with chicken",
+      "price": 4500,
+      "category": "Rice",
+      "description": "Smoky firewood-style jollof with a grilled chicken quarter and fried plantain.",
+      "unit": "plate",
+      "tags": [
+        "bestseller",
+        "spicy"
+      ]
+    },
+    {
+      "name": "Fried rice with turkey",
+      "price": 5200,
+      "category": "Rice",
+      "description": "Vegetable fried rice with peppered turkey and coleslaw.",
+      "unit": "plate"
+    },
+    {
+      "name": "Ofada rice and ayamase",
+      "price": 5000,
+      "category": "Rice",
+      "description": "Local ofada rice with green pepper sauce, assorted meat and boiled egg.",
+      "unit": "plate",
+      "tags": [
+        "spicy"
+      ]
+    },
+    {
+      "name": "Egusi soup with pounded yam",
+      "price": 5500,
+      "category": "Soups & swallow",
+      "description": "Melon seed soup with spinach, beef and stockfish, served with pounded yam.",
+      "unit": "plate",
+      "tags": [
+        "bestseller"
+      ]
+    },
+    {
+      "name": "Efo riro with amala",
+      "price": 4800,
+      "category": "Soups & swallow",
+      "description": "Rich vegetable stew with assorted meat and soft amala.",
+      "unit": "plate"
+    },
+    {
+      "name": "Pepper soup (goat meat)",
+      "price": 4000,
+      "category": "Soups & swallow",
+      "description": "Hot, spiced goat meat pepper soup.",
+      "unit": "bowl",
+      "tags": [
+        "spicy"
+      ]
+    },
+    {
+      "name": "Small chops box",
+      "price": 6500,
+      "category": "Small chops",
+      "description": "Puff-puff, spring rolls, samosas, peppered gizzard and chicken wings for two.",
+      "unit": "box",
+      "tags": [
+        "party"
+      ]
+    },
+    {
+      "name": "Moi moi",
+      "price": 1200,
+      "category": "Sides",
+      "description": "Steamed bean pudding with egg and fish.",
+      "unit": "wrap"
+    },
+    {
+      "name": "Fried plantain (dodo)",
+      "price": 1000,
+      "category": "Sides",
+      "description": "Sweet ripe plantain, fried golden.",
+      "unit": "portion"
+    },
+    {
+      "name": "Zobo drink",
+      "price": 1200,
+      "category": "Drinks",
+      "description": "Chilled hibiscus drink with ginger and pineapple.",
+      "unit": "50cl bottle"
+    },
+    {
+      "name": "Party jollof tray",
+      "price": 65000,
+      "category": "Party trays",
+      "description": "Feeds about 20 guests, with 20 pieces of chicken.",
+      "unit": "tray",
+      "leadTime": "48 hours' notice",
+      "priceFrom": true,
+      "tags": [
+        "party"
+      ]
+    }
+  ]
+}
