@@ -106,13 +106,13 @@ How to work:
         {
             "name": "storefront_builder",
             "function": {
-                "description": "Builds and changes the storefront draft in Awning Studio from the owner's facts, says what is still missing, and downloads the finished storefront when the owner asks.",
+                "description": "Reads, builds, changes and downloads the owner's storefront, which is already saved in Awning Studio. It can look up everything in the saved draft, so it needs no business details to check or download it: a request such as 'Download it now.' is enough. It also says what is still missing.",
                 "parameters": {
                     "type": "object",
                     "properties": {
                         "request": {
                             "type": "string",
-                            "description": "What the owner wants, with every fact they gave in their own words. The builder cannot see the chat."
+                            "description": "What the owner wants, such as 'Download it now.', plus any new facts they gave, in their own words. The builder sees the saved draft but not the chat."
                         }
                     },
                     "required": ["request"]
