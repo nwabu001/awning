@@ -64,7 +64,6 @@ class AwningPage {
     this.filters = { query: "", category: "", country: "", openNow: false };
     this.route = "home";
     this.tab = "business";
-    this.previewReady = false;
     this.lastDownload = null;
     this.bind();
     this.renderAll();
@@ -335,7 +334,6 @@ class AwningPage {
     }
     window.addEventListener("message", (event) => {
       if (event.origin === location.origin && event.data && event.data.type === "awning:preview-ready") {
-        this.previewReady = true;
         this.sendPreview();
       }
     });
@@ -536,8 +534,9 @@ class AwningPage {
     $("preview-url").textContent = `${this.draft.store.slug}.netlify.app`;
   }
 
+  /** Send the draft to the preview. One sent too early is lost, and the preview asks again when it is ready. */
   sendPreview() {
-    if (HEADLESS || !this.previewReady) return;
+    if (HEADLESS) return;
     const frame = $("preview");
     frame.contentWindow?.postMessage({ type: "awning:preview", store: { ...this.draft.storeRecord(), demo: false } }, location.origin);
   }
