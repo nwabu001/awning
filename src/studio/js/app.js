@@ -625,3 +625,11 @@ export class App {
 }
 
 App.page = new AwningPage(await loadDirectory());
+
+// The floating button leads to the assistant, so it hides while the assistant is on
+// screen. Otherwise it would cover the chat's own buttons on a phone.
+if (!HEADLESS && "IntersectionObserver" in globalThis) {
+  const button = document.querySelector(".dock-fab");
+  new IntersectionObserver(([entry]) => { button.hidden = entry.isIntersecting; })
+    .observe(document.getElementById("assistant"));
+}

@@ -1,2 +1,3 @@
 a5efcf59148eebb7f37a97874532f9f6d03637df Sat Dec 26 17:30:56 2026 -0800
 https://github.com/cognizant-ai-labs/agentic-web (skills/agentify-website)
+Local change, Dec 28 2026: runtime/ui.js, ensureRemoteNode shows the address of the network being called when several share a host.

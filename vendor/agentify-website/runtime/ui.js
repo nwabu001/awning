@@ -839,7 +839,8 @@ export function mountApp(root, { engine, trace, manifest, connect = null }) {
       nodeMeta.set(host, meta);
       return meta;
     }
-    if (address && !meta.address) meta.address = address;
+    // Awning: stores share a host, so show the address of the network being called.
+    if (address) meta.address = address;
     if (brand || network) {
       const b = splitBrand(brand || network);
       meta.label = b.label || network || meta.label;

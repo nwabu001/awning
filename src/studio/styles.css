@@ -243,6 +243,7 @@
   .shell { grid-template-columns: minmax(0, 1fr); }
   .dock { position: static; height: auto; border-left: 0; border-top: 1px solid var(--line); }
   .dock-fab { display: inline-flex; position: fixed; right: 18px; bottom: 18px; z-index: 40; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; box-shadow: var(--shadow-lg); }
+  .dock-fab[hidden] { display: none; }
   .dock-fab:hover { color: #fff; background: var(--teal-2); }
   .hero { grid-template-columns: minmax(0, 1fr); padding-top: 44px; }
   .hero-art { min-height: 0; max-width: 560px; }
